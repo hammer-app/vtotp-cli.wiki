@@ -1,5 +1,3 @@
-# Welcome to vtotp Wiki
-
 `vtotp`はWindows / Linux / macOS に対応した、安全な Vault 鍵分離型の TOTP CLI 認証ツールです。
 
 ---
